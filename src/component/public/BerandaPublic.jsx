@@ -72,7 +72,7 @@ export default function BerandaPublic() {
       {/* ================= HERO ================= */}
       <section
         ref={heroRef}
-        className="relative w-screen h-[100svh] bg-black text-white overflow-hidden"
+        className="relative w-screen h-[100svh] bg-black text-white overflow-hidden pt-15"
       >
         <motion.div
           style={{ y: glowY }}

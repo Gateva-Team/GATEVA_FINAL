@@ -113,7 +113,7 @@ export default function NavbarUser() {
         showNavbar ? "translate-y-0" : "-translate-y-full"
       }`}
     >
-      <div className="h-20 bg-[#0b0b14]/85 backdrop-blur-xl border-b border-white/10">
+      <div className="h-20 bg-[#0b0b14]/30 backdrop-blur-xl border-b border-white/10">
         <div className="max-w-7xl mx-auto px-6 h-full flex items-center justify-between">
           {/* LOGO */}
           <Link to={logo.link} className="flex items-center gap-3">
